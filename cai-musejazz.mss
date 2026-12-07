@@ -409,7 +409,7 @@
     <doubleBarlineBeforeKeySig>0</doubleBarlineBeforeKeySig>
     <doubleBarlineBeforeTimeSig>0</doubleBarlineBeforeTimeSig>
     <swingRatio>66</swingRatio>
-    <swingUnit></swingUnit>
+    <swingUnit>eighth</swingUnit>
     <chordSymbolSpelling>standard</chordSymbolSpelling>
     <automaticCapitalization>1</automaticCapitalization>
     <lowerCaseMinorChords>0</lowerCaseMinorChords>
@@ -792,7 +792,7 @@
     <fingeringFrameBgColor r="255" g="255" b="255" a="0"/>
     <fingeringOffset x="0" y="0"/>
     <fingeringPosition>center</fingeringPosition>
-    <tabFretNumberFontFace>FreeSans</tabFretNumberFontFace>
+    <tabFretNumberFontFace>MuseJazz Text</tabFretNumberFontFace>
     <tabFretNumberFontSize>9</tabFretNumberFontSize>
     <tabFretNumberLineSpacing>1</tabFretNumberLineSpacing>
     <tabFretNumberFontSpatiumDependent>1</tabFretNumberFontSpatiumDependent>
@@ -836,7 +836,7 @@
     <rhGuitarFingeringFrameBgColor r="255" g="255" b="255" a="0"/>
     <rhGuitarFingeringOffset x="0" y="0"/>
     <rhGuitarFingeringPosition>center</rhGuitarFingeringPosition>
-    <hammerOnPullOffTappingFontFace>Edwin</hammerOnPullOffTappingFontFace>
+    <hammerOnPullOffTappingFontFace>MuseJazz Text</hammerOnPullOffTappingFontFace>
     <hammerOnPullOffTappingFontSize>8</hammerOnPullOffTappingFontSize>
     <hammerOnPullOffTappingLineSpacing>1</hammerOnPullOffTappingLineSpacing>
     <hammerOnPullOffTappingFontSpatiumDependent>1</hammerOnPullOffTappingFontSpatiumDependent>
@@ -919,7 +919,7 @@
     <harpPedalTextDiagramPosBelow x="0" y="2.5"/>
     <harpPedalTextDiagramMinDistance>0.5</harpPedalTextDiagramMinDistance>
     <harpPedalTextDiagramPosition>left</harpPedalTextDiagramPosition>
-    <articulationFontFace>Edwin</articulationFontFace>
+    <articulationFontFace>MuseJazz Text</articulationFontFace>
     <articulationFontSize>8</articulationFontSize>
     <articulationLineSpacing>1</articulationLineSpacing>
     <articulationFontSpatiumDependent>1</articulationFontSpatiumDependent>
@@ -1092,7 +1092,7 @@
     <measureNumberPosition>center</measureNumberPosition>
     <measureNumberTextStyle>measure_number</measureNumberTextStyle>
     <measureNumberAlignToBarline>1</measureNumberAlignToBarline>
-    <measureNumberAlternateFontFace>Edwin</measureNumberAlternateFontFace>
+    <measureNumberAlternateFontFace>MuseJazz Text</measureNumberAlternateFontFace>
     <measureNumberAlternateFontSize>10</measureNumberAlternateFontSize>
     <measureNumberAlternateLineSpacing>1</measureNumberAlternateLineSpacing>
     <measureNumberAlternateFontSpatiumDependent>0</measureNumberAlternateFontSpatiumDependent>
@@ -1223,7 +1223,7 @@
     <rehearsalMarkFrameType>1</rehearsalMarkFrameType>
     <rehearsalMarkFramePadding>0.5</rehearsalMarkFramePadding>
     <rehearsalMarkFrameWidth>0.2</rehearsalMarkFrameWidth>
-    <rehearsalMarkFrameRound>0.403175</rehearsalMarkFrameRound>
+    <rehearsalMarkFrameRound>0.4</rehearsalMarkFrameRound>
     <rehearsalMarkFrameFgColor r="0" g="0" b="0" a="255"/>
     <rehearsalMarkFrameBgColor r="255" g="255" b="255" a="0"/>
     <rehearsalMarkPosition>center</rehearsalMarkPosition>
@@ -1231,7 +1231,7 @@
     <rehearsalMarkPosAbove x="0" y="-3"/>
     <rehearsalMarkPosBelow x="0" y="4"/>
     <rehearsalMarkMinDistance>0.5</rehearsalMarkMinDistance>
-    <repeatPlayCountFontFace>Edwin</repeatPlayCountFontFace>
+    <repeatPlayCountFontFace>MuseJazz Text</repeatPlayCountFontFace>
     <repeatPlayCountFontSize>10</repeatPlayCountFontSize>
     <repeatPlayCountLineSpacing>1</repeatPlayCountLineSpacing>
     <repeatPlayCountFontSpatiumDependent>1</repeatPlayCountFontSpatiumDependent>
@@ -1302,7 +1302,7 @@
     <textLineColor r="0" g="0" b="0" a="255"/>
     <textLineTextAlign>left,center</textLineTextAlign>
     <textLineSystemFlag>0</textLineSystemFlag>
-    <systemTextLineFontFace>Edwin</systemTextLineFontFace>
+    <systemTextLineFontFace>MuseJazz Text</systemTextLineFontFace>
     <systemTextLineFontSize>12</systemTextLineFontSize>
     <systemTextLineLineSpacing>1</systemTextLineLineSpacing>
     <systemTextLineFontSpatiumDependent>1</systemTextLineFontSpatiumDependent>
@@ -1490,7 +1490,7 @@
     <figuredBassFontStyle>0</figuredBassFontStyle>
     <figuredBassColor r="0" g="0" b="0" a="255"/>
     <user1Name></user1Name>
-    <user1FontFace>FreeSerif</user1FontFace>
+    <user1FontFace>MuseJazz Text</user1FontFace>
     <user1FontSize>10</user1FontSize>
     <user1LineSpacing>1</user1LineSpacing>
     <user1FontSpatiumDependent>1</user1FontSpatiumDependent>
@@ -1507,7 +1507,7 @@
     <user1FrameBgColor r="255" g="255" b="255" a="0"/>
     <user1Position>left</user1Position>
     <user2Name></user2Name>
-    <user2FontFace>FreeSerif</user2FontFace>
+    <user2FontFace>MuseJazz Text</user2FontFace>
     <user2FontSize>10</user2FontSize>
     <user2LineSpacing>1</user2LineSpacing>
     <user2FontSpatiumDependent>1</user2FontSpatiumDependent>
@@ -1524,7 +1524,7 @@
     <user2FrameBgColor r="255" g="255" b="255" a="0"/>
     <user2Position>left</user2Position>
     <user3Name></user3Name>
-    <user3FontFace>FreeSerif</user3FontFace>
+    <user3FontFace>MuseJazz Text</user3FontFace>
     <user3FontSize>10</user3FontSize>
     <user3LineSpacing>1</user3LineSpacing>
     <user3FontSpatiumDependent>1</user3FontSpatiumDependent>
@@ -1541,7 +1541,7 @@
     <user3FrameBgColor r="255" g="255" b="255" a="0"/>
     <user3Position>left</user3Position>
     <user4Name></user4Name>
-    <user4FontFace>FreeSerif</user4FontFace>
+    <user4FontFace>MuseJazz Text</user4FontFace>
     <user4FontSize>10</user4FontSize>
     <user4LineSpacing>1</user4LineSpacing>
     <user4FontSpatiumDependent>1</user4FontSpatiumDependent>
@@ -1558,7 +1558,7 @@
     <user4FrameBgColor r="255" g="255" b="255" a="0"/>
     <user4Position>left</user4Position>
     <user5Name></user5Name>
-    <user5FontFace>FreeSerif</user5FontFace>
+    <user5FontFace>MuseJazz Text</user5FontFace>
     <user5FontSize>10</user5FontSize>
     <user5LineSpacing>1</user5LineSpacing>
     <user5FontSpatiumDependent>1</user5FontSpatiumDependent>
@@ -1575,7 +1575,7 @@
     <user5FrameBgColor r="255" g="255" b="255" a="0"/>
     <user5Position>left</user5Position>
     <user6Name></user6Name>
-    <user6FontFace>FreeSerif</user6FontFace>
+    <user6FontFace>MuseJazz Text</user6FontFace>
     <user6FontSize>10</user6FontSize>
     <user6LineSpacing>1</user6LineSpacing>
     <user6FontSpatiumDependent>1</user6FontSpatiumDependent>
@@ -1592,7 +1592,7 @@
     <user6FrameBgColor r="255" g="255" b="255" a="0"/>
     <user6Position>left</user6Position>
     <user7Name></user7Name>
-    <user7FontFace>FreeSerif</user7FontFace>
+    <user7FontFace>MuseJazz Text</user7FontFace>
     <user7FontSize>10</user7FontSize>
     <user7LineSpacing>1</user7LineSpacing>
     <user7FontSpatiumDependent>1</user7FontSpatiumDependent>
@@ -1609,7 +1609,7 @@
     <user7FrameBgColor r="255" g="255" b="255" a="0"/>
     <user7Position>left</user7Position>
     <user8Name></user8Name>
-    <user8FontFace>FreeSerif</user8FontFace>
+    <user8FontFace>MuseJazz Text</user8FontFace>
     <user8FontSize>10</user8FontSize>
     <user8LineSpacing>1</user8LineSpacing>
     <user8FontSpatiumDependent>1</user8FontSpatiumDependent>
@@ -1626,7 +1626,7 @@
     <user8FrameBgColor r="255" g="255" b="255" a="0"/>
     <user8Position>left</user8Position>
     <user9Name></user9Name>
-    <user9FontFace>FreeSerif</user9FontFace>
+    <user9FontFace>MuseJazz Text</user9FontFace>
     <user9FontSize>10</user9FontSize>
     <user9LineSpacing>1</user9LineSpacing>
     <user9FontSpatiumDependent>1</user9FontSpatiumDependent>
@@ -1643,7 +1643,7 @@
     <user9FrameBgColor r="255" g="255" b="255" a="0"/>
     <user9Position>left</user9Position>
     <user10Name></user10Name>
-    <user10FontFace>FreeSerif</user10FontFace>
+    <user10FontFace>MuseJazz Text</user10FontFace>
     <user10FontSize>10</user10FontSize>
     <user10LineSpacing>1</user10LineSpacing>
     <user10FontSpatiumDependent>1</user10FontSpatiumDependent>
@@ -1660,7 +1660,7 @@
     <user10FrameBgColor r="255" g="255" b="255" a="0"/>
     <user10Position>left</user10Position>
     <user11Name></user11Name>
-    <user11FontFace>FreeSerif</user11FontFace>
+    <user11FontFace>MuseJazz Text</user11FontFace>
     <user11FontSize>10</user11FontSize>
     <user11LineSpacing>1</user11LineSpacing>
     <user11FontSpatiumDependent>1</user11FontSpatiumDependent>
@@ -1677,7 +1677,7 @@
     <user11FrameBgColor r="255" g="255" b="255" a="0"/>
     <user11Position>left</user11Position>
     <user12Name></user12Name>
-    <user12FontFace>FreeSerif</user12FontFace>
+    <user12FontFace>MuseJazz Text</user12FontFace>
     <user12FontSize>10</user12FontSize>
     <user12LineSpacing>1</user12LineSpacing>
     <user12FontSpatiumDependent>1</user12FontSpatiumDependent>
@@ -1718,7 +1718,7 @@
     <letRingPosition>left</letRingPosition>
     <letRingEndHookType>3</letRingEndHookType>
     <letRingOffset x="0" y="0"/>
-    <whammyBarFontFace>Edwin</whammyBarFontFace>
+    <whammyBarFontFace>MuseJazz Text</whammyBarFontFace>
     <whammyBarFontSize>10</whammyBarFontSize>
     <whammyBarLineSpacing>1</whammyBarLineSpacing>
     <whammyBarFontSpatiumDependent>1</whammyBarFontSpatiumDependent>
